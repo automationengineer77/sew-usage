@@ -1,0 +1,19 @@
+# Session cookies — NEVER commit these
+cookies.json
+
+# Generated reports
+report.json
+report.html
+api_dump.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets — NEVER commit
+.env
+
+# Dev probe scripts
+probe_api.py
+probe_aura.py

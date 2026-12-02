@@ -1,0 +1,13 @@
+[
+  {"name": "sid",            "value": "YOUR_SALESFORCE_SESSION_ID", "domain": "my.southeastwater.com.au", "path": "/", "httpOnly": true,  "secure": true},
+  {"name": "sid_Client",     "value": "YOUR_SID_CLIENT",            "domain": "my.southeastwater.com.au", "path": "/", "httpOnly": false, "secure": true},
+  {"name": "oinfo",          "value": "YOUR_OINFO",                 "domain": "my.southeastwater.com.au", "path": "/", "httpOnly": false, "secure": true},
+  {"name": "oid",            "value": "YOUR_ORG_ID",                "domain": "my.southeastwater.com.au", "path": "/", "httpOnly": false, "secure": true},
+  {"name": "inst",           "value": "APP_Oa",                     "domain": "my.southeastwater.com.au", "path": "/", "httpOnly": false, "secure": true},
+  {"name": "__Secure-has-sid","value": "YOUR_SECURE_SID",           "domain": "my.southeastwater.com.au", "path": "/", "httpOnly": false, "secure": true},
+  {"name": "clientSrc",      "value": "YOUR_IP",                    "domain": "my.southeastwater.com.au", "path": "/", "httpOnly": false, "secure": true},
+  {"name": "autocomplete",   "value": "1",                          "domain": "my.southeastwater.com.au", "path": "/", "httpOnly": false, "secure": true},
+  {"name": "CookieConsentPolicy", "value": "0:1",                   "domain": "my.southeastwater.com.au", "path": "/", "httpOnly": false, "secure": true},
+  {"name": "LSKey-c$CookieConsentPolicy", "value": "0:1",           "domain": "my.southeastwater.com.au", "path": "/", "httpOnly": false, "secure": true},
+  {"name": "renderCtx",      "value": "YOUR_RENDER_CTX",            "domain": "my.southeastwater.com.au", "path": "/s", "httpOnly": false, "secure": true}
+]
